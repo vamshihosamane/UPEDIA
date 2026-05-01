@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPEDIA – Ultimate UFC Fighter Encyclopedia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>UPEDIA</h1>
+                <span>Ultimate UFC Fighter Encyclopedia</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#weight-classes" class="nav-link">Weight Classes</a></li>
+                <li><a href="#fighters" class="nav-link">Fighters</a></li>
+                <li><a href="#rankings" class="nav-link">Rankings</a></li>
+            </ul>
+            <div class="nav-search">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search fighters..." class="search-input">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="app">
+        <!-- Homepage Section -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">UPEDIA</h1>
+                    <p class="hero-subtitle">Ultimate UFC Fighter Encyclopedia</p>
+                </div>
+            </div>
+
+            <!-- Featured Fighters -->
+            <section class="featured-fighters">
+                <div class="container">
+                    <h2 class="section-title">Featured Fighters</h2>
+                    <div id="featuredFighters" class="fighters-grid">
+                        <!-- Dynamically populated -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Weight Classes -->
+            <section id="weight-classes" class="weight-classes">
+                <div class="container">
+                    <h2 class="section-title">Weight Classes</h2>
+                    <div id="weightClassGrid" class="weight-grid">
+                        <!-- Dynamically populated -->
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Fighter Profile Page -->
+        <section id="fighter-profile" class="page">
+            <div class="container">
+                <button class="back-btn" onclick="showPage('home')">
+                    <i class="fas fa-arrow-left"></i> Back
+                </button>
+                <div id="fighterProfileContent">
+                    <!-- Dynamically populated -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Weight Class Page -->
+        <section id="weight-class-page" class="page">
+            <div class="container">
+                <button class="back-btn" onclick="showPage('home')">
+                    <i class="fas fa-arrow-left"></i> Back
+                </button>
+                <div id="weightClassContent">
+                    <!-- Dynamically populated -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Rankings Page -->
+        <section id="rankings-page" class="page">
+            <div class="container">
+                <button class="back-btn" onclick="showPage('home')">
+                    <i class="fas fa-arrow-left"></i> Back
+                </button>
+                <h2 class="section-title">UFC Rankings</h2>
+                <div id="rankingsContent">
+                    <!-- Dynamically populated -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>UPEDIA</h3>
+                    <p>Your ultimate source for UFC fighter information</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#weight-classes">Weight Classes</a></li>
+                        <li><a href="#fighters">Fighters</a></li>
+                        <li><a href="#rankings">Rankings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 UPEDIA. All rights reserved. | Built with passion for MMA</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Spinner -->
+    <div id="loadingSpinner" class="loading-spinner">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="fighters-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
